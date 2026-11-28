@@ -7,7 +7,7 @@ jobs:
   say-hello:
     runs-on: ubuntu-latest
     
-  steps:
+    steps:
     - name: Say hello to everyone
       run: echo "Hello Desto"
       
